@@ -1,18 +1,9 @@
 ﻿{
-    "revisado":  "2026-12-08T12:15:06Z",
+    "revisado":  "2026-12-08T13:38:51Z",
     "fallas":  [
 
                ],
     "precios":  [
-                    {
-                        "tienda":  "Elektra",
-                        "producto":  "PS5 Slim Disco",
-                        "condicion":  "Nuevo",
-                        "precio":  15999,
-                        "nombre":  "Consola PS5 Edición Estándar Slim más 2 Juegos",
-                        "internacional":  false,
-                        "url":  "https://www.elektra.mx/consola-ps5-edicion-estandar-slim-mas-2-juegos-3024791/p"
-                    },
                     {
                         "tienda":  "Elektra",
                         "producto":  "PS5 Slim Digital",
@@ -21,6 +12,15 @@
                         "nombre":  "Consola PS5 Edición Digital Slim más 2 Juegos",
                         "internacional":  false,
                         "url":  "https://www.elektra.mx/consola-ps5-edicion-digital-slim-mas-2-juegos-3024381/p"
+                    },
+                    {
+                        "tienda":  "Elektra",
+                        "producto":  "PS5 Slim Disco",
+                        "condicion":  "Nuevo",
+                        "precio":  15999,
+                        "nombre":  "Consola PS5 Edición Estándar Slim más 2 Juegos",
+                        "internacional":  false,
+                        "url":  "https://www.elektra.mx/consola-ps5-edicion-estandar-slim-mas-2-juegos-3024791/p"
                     },
                     {
                         "tienda":  "Chedraui",
@@ -35,7 +35,7 @@
                         "tienda":  "Cyberpuerta",
                         "producto":  "PS5 Slim Disco",
                         "condicion":  "Nuevo",
-                        "precio":  21439,
+                        "precio":  21499,
                         "nombre":  "Sony PlayStation 5 Slim 1TB, Wi-Fi, Lector de Discos, Negro/Blanco",
                         "internacional":  false,
                         "url":  "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-1TB-Wi-Fi-Lector-de-Discos-Negro-Blanco-1.html"
