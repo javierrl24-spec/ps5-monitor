@@ -1,5 +1,5 @@
 ﻿{
-    "revisado":  "2026-12-10T08:28:26Z",
+    "revisado":  "2026-12-11T01:53:26Z",
     "fallas":  [
 
                ],
@@ -17,10 +17,10 @@
                         "tienda":  "Elektra",
                         "producto":  "PS5 Slim Disco",
                         "condicion":  "Nuevo",
-                        "precio":  15999,
-                        "nombre":  "Consola PS5 Edición Estándar Slim más 2 Juegos",
+                        "precio":  13099,
+                        "nombre":  "Consola PS5 Ratchet And Clank y Returnal Estandar",
                         "internacional":  false,
-                        "url":  "https://www.elektra.mx/consola-ps5-edicion-estandar-slim-mas-2-juegos-3024791/p"
+                        "url":  "https://www.elektra.mx/consola-ps5-ratchet-and-clank-y-returnal-estandar-1300700765/p"
                     },
                     {
                         "tienda":  "Chedraui",
@@ -35,19 +35,10 @@
                         "tienda":  "Cyberpuerta",
                         "producto":  "PS5 Slim Digital",
                         "condicion":  "Nuevo",
-                        "precio":  15139,
+                        "precio":  15699,
                         "nombre":  "Playstation 5 ASTRO BOT + GT7 825GB, Wi-Fi, Negro/Blanco",
                         "internacional":  false,
                         "url":  "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Playstation-5-ASTRO-BOT-GT7-825GB-Wi-Fi-Negro-Blanco.html"
-                    },
-                    {
-                        "tienda":  "Cyberpuerta",
-                        "producto":  "PS5 Slim Disco",
-                        "condicion":  "Nuevo",
-                        "precio":  21269,
-                        "nombre":  "Sony PlayStation 5 Slim 1TB, Wi-Fi, Lector de Discos, Negro/Blanco",
-                        "internacional":  false,
-                        "url":  "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Sony-PlayStation-5-Slim-1TB-Wi-Fi-Lector-de-Discos-Negro-Blanco-1.html"
                     },
                     {
                         "tienda":  "Liverpool",
@@ -56,7 +47,7 @@
                         "precio":  12499,
                         "nombre":  "Consola PS5 de 825 GB edición bundle",
                         "internacional":  false,
-                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5/1156059630"
+                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-1-tb-edici%c3%b3n-digital/1180626294"
                     },
                     {
                         "tienda":  "Liverpool",
@@ -65,7 +56,7 @@
                         "precio":  14699,
                         "nombre":  "Consola PS5 de 1 TB edición estándar",
                         "internacional":  false,
-                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-825-gb-edici%c3%b3n-limitada-wolverine/1207352230"
+                        "url":  "https://www.liverpool.com.mx/tienda/pdp/grand-theft-auto-vi-est%c3%a1ndar-para-ps5/1202886040"
                     }
                 ]
 }
