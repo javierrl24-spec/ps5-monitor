@@ -1,5 +1,5 @@
 ﻿{
-    "revisado":  "2026-12-11T17:38:05Z",
+    "revisado":  "2026-12-12T08:57:39Z",
     "fallas":  [
 
                ],
@@ -48,15 +48,6 @@
                         "nombre":  "Consola PS5 de 825 GB edición bundle",
                         "internacional":  false,
                         "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5/1156059630"
-                    },
-                    {
-                        "tienda":  "Liverpool",
-                        "producto":  "PS5 Slim Disco",
-                        "condicion":  "Nuevo",
-                        "precio":  14699,
-                        "nombre":  "Consola PS5 de 1 TB edición estándar",
-                        "internacional":  false,
-                        "url":  "https://www.liverpool.com.mx/tienda/pdp/grand-theft-auto-vi-est%c3%a1ndar-para-ps5/1202886040"
                     }
                 ]
 }
