@@ -1,5 +1,5 @@
 ﻿{
-    "revisado":  "2026-12-13T00:59:44Z",
+    "revisado":  "2026-12-13T14:20:38Z",
     "fallas":  [
 
                ],
@@ -47,7 +47,16 @@
                         "precio":  12499,
                         "nombre":  "Consola PS5 de 825 GB edición bundle",
                         "internacional":  false,
-                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5/1156059630"
+                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-1-tb-edici%c3%b3n-digital/1180626294"
+                    },
+                    {
+                        "tienda":  "Liverpool",
+                        "producto":  "PS5 Slim Disco",
+                        "condicion":  "Nuevo",
+                        "precio":  20409,
+                        "nombre":  "Consola fija ps5 de 825 gb edición estándar",
+                        "internacional":  false,
+                        "url":  "https://www.liverpool.com.mx/tienda/pdp/control-dualsense-inal%c3%a1mbrico-para-ps5-edici%c3%b3n-especial/1192941942"
                     }
                 ]
 }
