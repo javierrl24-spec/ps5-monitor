@@ -1,5 +1,5 @@
 ﻿{
-    "revisado":  "2026-12-14T22:44:30Z",
+    "revisado":  "2026-12-15T16:16:38Z",
     "fallas":  [
 
                ],
@@ -17,7 +17,7 @@
                         "tienda":  "Elektra",
                         "producto":  "PS5 Slim Disco",
                         "condicion":  "Nuevo",
-                        "precio":  15999,
+                        "precio":  16299,
                         "nombre":  "Consola PS5 Edición Estándar Slim más 2 Juegos",
                         "internacional":  false,
                         "url":  "https://www.elektra.mx/consola-ps5-edicion-estandar-slim-mas-2-juegos-3024791/p"
@@ -35,7 +35,7 @@
                         "tienda":  "Cyberpuerta",
                         "producto":  "PS5 Slim Digital",
                         "condicion":  "Nuevo",
-                        "precio":  15669,
+                        "precio":  15459,
                         "nombre":  "Playstation 5 ASTRO BOT + GT7 825GB, Wi-Fi, Negro/Blanco",
                         "internacional":  false,
                         "url":  "https://www.cyberpuerta.mx/Audio-y-Video/Consolas-y-Juegos/PlayStation-5-PS5/Consolas-PlayStation-5/Playstation-5-ASTRO-BOT-GT7-825GB-Wi-Fi-Negro-Blanco.html"
@@ -47,7 +47,7 @@
                         "precio":  17499,
                         "nombre":  "Consola PS5 de 825 GB edición bundle",
                         "internacional":  false,
-                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-825-gb-edici%c3%b3n-limitada-wolverine/1207352230"
+                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-825-gb-edici%c3%b3n-bundle-wolverine/999705036571"
                     }
                 ]
 }
