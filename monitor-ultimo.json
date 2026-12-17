@@ -1,5 +1,5 @@
 ﻿{
-    "revisado":  "2026-12-17T13:40:18Z",
+    "revisado":  "2026-12-17T18:39:48Z",
     "fallas":  [
 
                ],
@@ -44,19 +44,10 @@
                         "tienda":  "Liverpool",
                         "producto":  "PS5 Slim Digital",
                         "condicion":  "Nuevo",
-                        "precio":  13799,
+                        "precio":  17499,
                         "nombre":  "Consola PS5 de 825 GB edición bundle",
                         "internacional":  false,
                         "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-825-gb/1099815139"
-                    },
-                    {
-                        "tienda":  "Liverpool",
-                        "producto":  "PS5 Slim Disco",
-                        "condicion":  "Nuevo",
-                        "precio":  16199,
-                        "nombre":  "Consola PS5 de 1 TB edición estándar",
-                        "internacional":  false,
-                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-825-gb-edici%c3%b3n-bundle-wolverine/999705036571"
                     }
                 ]
 }
