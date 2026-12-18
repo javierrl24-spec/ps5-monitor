@@ -1,5 +1,5 @@
 ﻿{
-    "revisado":  "2026-12-17T22:30:34Z",
+    "revisado":  "2026-12-18T01:47:22Z",
     "fallas":  [
 
                ],
@@ -45,9 +45,18 @@
                         "producto":  "PS5 Slim Digital",
                         "condicion":  "Nuevo",
                         "precio":  17499,
-                        "nombre":  "Consola PS5 de 825 GB edición bundle",
+                        "nombre":  "Consola PS5 de 1 TB edición digital",
                         "internacional":  false,
-                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-825-gb/1099815139"
+                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-825-gb-edici%c3%b3n-bundle-wolverine/999705036571"
+                    },
+                    {
+                        "tienda":  "Liverpool",
+                        "producto":  "PS5 Slim Disco",
+                        "condicion":  "Nuevo",
+                        "precio":  25409,
+                        "nombre":  "Consola fija ps5 de 1 tb edición estándar",
+                        "internacional":  false,
+                        "url":  "https://www.liverpool.com.mx/tienda/pdp/control-inal%c3%a1mbrico-para-ps5/1100088866"
                     }
                 ]
 }
