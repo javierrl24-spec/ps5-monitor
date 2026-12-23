@@ -1,5 +1,5 @@
 ﻿{
-    "revisado":  "2026-12-23T17:44:25Z",
+    "revisado":  "2026-12-23T22:15:42Z",
     "fallas":  [
                    "Cyberpuerta"
                ],
@@ -35,10 +35,19 @@
                         "tienda":  "Liverpool",
                         "producto":  "PS5 Slim Digital",
                         "condicion":  "Nuevo",
-                        "precio":  17598,
-                        "nombre":  "Consola fija ps5 de 825 gb edición digital",
+                        "precio":  13799,
+                        "nombre":  "Consola PS5 de 825 GB edición bundle",
                         "internacional":  false,
-                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-825-gb-edici%c3%b3n-limitada-wolverine/1207352230"
+                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-1-tb-edici%c3%b3n-est%c3%a1ndar/1186785793"
+                    },
+                    {
+                        "tienda":  "Liverpool",
+                        "producto":  "PS5 Slim Disco",
+                        "condicion":  "Nuevo",
+                        "precio":  16199,
+                        "nombre":  "Consola PS5 de 1 TB edición estándar",
+                        "internacional":  false,
+                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-825-gb/1099815139"
                     }
                 ]
 }
