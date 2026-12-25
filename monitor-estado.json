@@ -6,7 +6,7 @@
                                  "disponible":  false
                              },
     "Liverpool|1186785807":  {
-                                 "visto":  "2026-12-25T16:26:51",
+                                 "visto":  "2026-12-25T21:27:09",
                                  "precio":  13799,
                                  "avisado":  null,
                                  "disponible":  true
@@ -83,18 +83,18 @@
                                      "avisado":  null,
                                      "disponible":  true
                                  },
+    "Liverpool|1150221311":  {
+                                 "visto":  "2026-11-10T16:26:01",
+                                 "precio":  14499,
+                                 "avisado":  null,
+                                 "disponible":  false
+                             },
     "Liverpool|1146391784":  {
                                  "visto":  "2026-11-13T12:51:45",
                                  "precio":  9920,
                                  "avisado":  9920,
                                  "disponible":  false
                              },
-    "Elektra|1301964100":  {
-                               "visto":  "2026-11-10T20:42:31",
-                               "precio":  27999,
-                               "avisado":  null,
-                               "disponible":  false
-                           },
     "Cyberpuerta|1000044177":  {
                                    "visto":  "2026-11-30T06:36:25",
                                    "precio":  9389,
@@ -126,13 +126,13 @@
                                    "disponible":  false
                                },
     "Liverpool|1186785793":  {
-                                 "visto":  "2026-12-25T16:26:51",
+                                 "visto":  "2026-12-25T21:27:09",
                                  "precio":  16199,
                                  "avisado":  null,
                                  "disponible":  true
                              },
     "Chedraui|3879486":  {
-                             "visto":  "2026-12-25T16:26:51",
+                             "visto":  "2026-12-25T21:27:09",
                              "precio":  11490,
                              "avisado":  null,
                              "disponible":  false
@@ -144,7 +144,7 @@
                                "disponible":  false
                            },
     "Liverpool|1146453836":  {
-                                 "visto":  "2026-12-25T16:26:51",
+                                 "visto":  "2026-12-25T21:27:09",
                                  "precio":  17598,
                                  "avisado":  null,
                                  "disponible":  true
@@ -180,7 +180,7 @@
                                "disponible":  false
                            },
     "Chedraui|3879487":  {
-                             "visto":  "2026-12-25T16:26:51",
+                             "visto":  "2026-12-25T21:27:09",
                              "precio":  12499,
                              "avisado":  null,
                              "disponible":  true
@@ -222,7 +222,7 @@
                             "disponible":  false
                         },
     "Liverpool|1207352230":  {
-                                 "visto":  "2026-12-25T16:26:51",
+                                 "visto":  "2026-12-25T21:27:09",
                                  "precio":  21999,
                                  "avisado":  null,
                                  "disponible":  true
@@ -258,7 +258,7 @@
                                    "disponible":  false
                                },
     "Chedraui|3834914":  {
-                             "visto":  "2026-12-25T16:26:51",
+                             "visto":  "2026-12-25T21:27:09",
                              "precio":  14495,
                              "avisado":  null,
                              "disponible":  false
@@ -299,14 +299,14 @@
                                "avisado":  null,
                                "disponible":  false
                            },
-    "Liverpool|1150221311":  {
-                                 "visto":  "2026-11-10T16:26:01",
-                                 "precio":  14499,
-                                 "avisado":  null,
-                                 "disponible":  false
-                             },
+    "Elektra|1301964100":  {
+                               "visto":  "2026-11-10T20:42:31",
+                               "precio":  27999,
+                               "avisado":  null,
+                               "disponible":  false
+                           },
     "Liverpool|1099815139":  {
-                                 "visto":  "2026-12-25T16:26:51",
+                                 "visto":  "2026-12-25T21:27:09",
                                  "precio":  17599,
                                  "avisado":  null,
                                  "disponible":  true
