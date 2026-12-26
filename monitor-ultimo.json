@@ -1,5 +1,5 @@
 ﻿{
-    "revisado":  "2026-12-26T14:28:01Z",
+    "revisado":  "2026-12-26T19:01:32Z",
     "fallas":  [
                    "Elektra",
                    "Cyberpuerta"
@@ -21,7 +21,7 @@
                         "precio":  13799,
                         "nombre":  "Consola PS5 de 825 GB edición bundle",
                         "internacional":  false,
-                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-fija-ps5-de-825-gb-edici%c3%b3n-digital/1146453836"
+                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-1-tb-edici%c3%b3n-est%c3%a1ndar/1186785793"
                     },
                     {
                         "tienda":  "Liverpool",
@@ -30,7 +30,7 @@
                         "precio":  16199,
                         "nombre":  "Consola PS5 de 1 TB edición estándar",
                         "internacional":  false,
-                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-825-gb/1099815139"
+                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-fija-ps5-de-825-gb-edici%c3%b3n-digital/1146453836"
                     }
                 ]
 }
