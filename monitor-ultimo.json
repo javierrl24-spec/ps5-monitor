@@ -1,10 +1,27 @@
 ﻿{
-    "revisado":  "2026-12-30T10:17:36Z",
+    "revisado":  "2026-12-30T17:52:52Z",
     "fallas":  [
-                   "Elektra",
                    "Cyberpuerta"
                ],
     "precios":  [
+                    {
+                        "tienda":  "Elektra",
+                        "producto":  "PS5 Slim Digital",
+                        "condicion":  "Nuevo",
+                        "precio":  7699,
+                        "nombre":  "Consola PS5 Edición Digital Slim más 2 Juegos",
+                        "internacional":  false,
+                        "url":  "https://www.elektra.mx/consola-ps5-edicion-digital-slim-mas-2-juegos-3024381/p"
+                    },
+                    {
+                        "tienda":  "Elektra",
+                        "producto":  "PS5 Slim Disco",
+                        "condicion":  "Nuevo",
+                        "precio":  16299,
+                        "nombre":  "Consola PS5 Edición Estándar Slim más 2 Juegos",
+                        "internacional":  false,
+                        "url":  "https://www.elektra.mx/consola-ps5-edicion-estandar-slim-mas-2-juegos-3024791/p"
+                    },
                     {
                         "tienda":  "Chedraui",
                         "producto":  "PS5 Slim Digital",
@@ -16,19 +33,19 @@
                     },
                     {
                         "tienda":  "Liverpool",
-                        "producto":  "PS5 Slim Digital",
-                        "condicion":  "Nuevo",
-                        "precio":  13799,
-                        "nombre":  "Consola PS5 de 825 GB edición bundle",
-                        "internacional":  false,
-                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-1-tb-edici%c3%b3n-est%c3%a1ndar/1186785793"
-                    },
-                    {
-                        "tienda":  "Liverpool",
                         "producto":  "PS5 Slim Disco",
                         "condicion":  "Nuevo",
                         "precio":  16199,
                         "nombre":  "Consola PS5 de 1 TB edición estándar",
+                        "internacional":  false,
+                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-825-gb-edici%c3%b3n-bundle/1186785807"
+                    },
+                    {
+                        "tienda":  "Liverpool",
+                        "producto":  "PS5 Slim Digital",
+                        "condicion":  "Nuevo",
+                        "precio":  13799,
+                        "nombre":  "Consola PS5 de 825 GB edición bundle",
                         "internacional":  false,
                         "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-fija-ps5-de-825-gb-edici%c3%b3n-digital/1146453836"
                     }
