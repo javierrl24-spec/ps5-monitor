@@ -1,7 +1,8 @@
 ﻿{
-    "revisado":  "2027-01-02T09:53:21Z",
+    "revisado":  "2027-01-02T16:45:12Z",
     "fallas":  [
-                   "Cyberpuerta"
+                   "Cyberpuerta",
+                   "Liverpool"
                ],
     "precios":  [
                     {
@@ -30,24 +31,6 @@
                         "nombre":  "Bundle Consola Playstation 5 Edición Digital de 825 Gb: Astro Bot y Gran Turismo 7",
                         "internacional":  false,
                         "url":  "https://www.chedraui.com.mx/bundle-consola-playstation-5-edicion-digital-de-825-gb-astro-bot-y-gran-turismo-7-3879487/p"
-                    },
-                    {
-                        "tienda":  "Liverpool",
-                        "producto":  "PS5 Slim Disco",
-                        "condicion":  "Nuevo",
-                        "precio":  16199,
-                        "nombre":  "Consola PS5 de 1 TB edición estándar",
-                        "internacional":  false,
-                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-ps5-de-825-gb-edici%c3%b3n-bundle/1186785807"
-                    },
-                    {
-                        "tienda":  "Liverpool",
-                        "producto":  "PS5 Slim Digital",
-                        "condicion":  "Nuevo",
-                        "precio":  17598,
-                        "nombre":  "Consola fija ps5 de 825 gb edición digital",
-                        "internacional":  false,
-                        "url":  "https://www.liverpool.com.mx/tienda/pdp/consola-fija-ps5-de-1-tb-edici%c3%b3n-est%c3%a1ndar/1180626286"
                     }
                 ]
 }
